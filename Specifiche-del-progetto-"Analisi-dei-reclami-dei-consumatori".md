@@ -1,6 +1,6 @@
 L’obiettivo è migliorare l’efficacia nell’analisi dei reclami dei clienti tramite la ristrutturazione e la personalizzazione di un foglio di calcolo, al fine di ottimizzare l'accesso alle informazioni e il processo decisionale.
 
-**Valore Aggiunto Atteso**
+**Valore aggiunto atteso:**
 
 * Miglioramento dell’analisi geografica: La creazione di un tab dedicato agli insights geografici faciliterà l’identificazione delle aree 
   con il maggior numero di reclami, consentendo azioni mirate.
