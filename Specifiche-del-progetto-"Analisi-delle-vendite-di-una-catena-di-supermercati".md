@@ -1,0 +1,5 @@
+Una delle aziende più innovative nel panorama europeo, ha deciso di trasformare il proprio processo decisionale adottando un approccio data-driven. Per mantenere la propria leadership nel mercato, l'azienda desidera un sistema di monitoraggio continuo delle proprie operazioni in Europa e una strategia marketing mirata sui prodotti con il maggior potenziale di crescita.
+
+Il compito affidato al Data Analyst è creare una soluzione interattiva e dinamica per monitorare le performance aziendali e guidare le scelte strategiche, sostituendo metodi di analisi obsoleti come fogli di calcolo e presentazioni statiche.
+
+Grazie a un set di dashboard dinamiche e una Tableau Story ben strutturata, l'azienda sarà in grado di monitorare le sue operazioni in Europa e prendere decisioni di marketing più efficaci. Questa soluzione permetterà al business di migliorare l'efficienza, ridurre i costi e aumentare i profitti, assicurando il successo continuo in un mercato altamente competitivo.
