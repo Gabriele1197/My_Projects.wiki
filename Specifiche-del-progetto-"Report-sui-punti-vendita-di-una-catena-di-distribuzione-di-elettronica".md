@@ -15,16 +15,16 @@ Il report che verrà sviluppato fornirà un importante vantaggio competitivo gra
 
 
 * Decisioni basate sui dati: I dirigenti avranno accesso a informazioni precise e aggiornate per prendere decisioni strategiche mirate.    
-  Sarà possibile visualizzare i prodotti che vendono meglio in determinati periodi e le città con le migliori performance.
+  Sarà possibile visualizzare i prodotti che vendono meglio in determinati periodi e le città con le migliori performance;
 
 * Ottimizzazione delle vendite e delle promozioni: Grazie ai dati dettagliati, sarà possibile ottimizzare le campagne promozionali, 
-  identificando quali sconti e offerte hanno il maggiore impatto sulle vendite.
+  identificando quali sconti e offerte hanno il maggiore impatto sulle vendite;
 
 * Monitoraggio in tempo reale dei punti vendita: I manager potranno tenere sotto controllo l'andamento di ciascun negozio, migliorando la 
-  gestione delle scorte e delle risorse umane.
+  gestione delle scorte e delle risorse umane;
 
 * Gestione dei resi: L’integrazione dei dati sui resi permetterà di calcolare le vendite nette, offrendo una visione più accurata delle 
-  performance reali di ciascun punto vendita.
+  performance reali di ciascun punto vendita;
 
 * Interattività e navigabilità: La possibilità di navigare tra le varie pagine e usare segnalibri e pulsanti interattivi renderà il report 
   di facile utilizzo anche per utenti non tecnici.
