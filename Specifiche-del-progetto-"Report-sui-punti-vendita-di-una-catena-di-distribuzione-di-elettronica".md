@@ -9,7 +9,7 @@ Inoltre, sarà necessario:
 
 * Creare una pagina che tenga conto dei resi per calcolare le vendite nette, al fine di avere una visione più accurata delle performance.
 
-##**Valore aggiunto atteso**:
+**Valore aggiunto atteso**:
 
 Il report che verrà sviluppato fornirà un importante vantaggio competitivo grazie a:
 
