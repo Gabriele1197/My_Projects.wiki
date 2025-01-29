@@ -1,7 +1,7 @@
 Un'azienda vuole sviluppare un modello di machine learning supervisionato per prevedere i comportamenti futuri dei propri clienti, basandosi sui dati transazionali e sulle caratteristiche del possesso di prodotti. Lo scopo del progetto è creare una tabella denormalizzata con una serie di indicatori (feature) derivati dalle tabelle disponibili nel database, che rappresentano i comportamenti e le attività finanziarie dei clienti.
 Il nostro obiettivo è creare una tabella di feature per il training di modelli di machine learning, arricchendo i dati dei clienti con vari indicatori calcolati a partire dalle loro transazioni e dai conti posseduti. La tabella finale sarà riferita all'ID cliente e conterrà informazioni sia di tipo quantitativo che qualitativo.
 
-**Valore aggiunto atteso
+**Valore aggiunto atteso:**
 
 La tabella denormalizzata permetterà di estrarre feature comportamentali avanzate per l'addestramento di modelli di machine learning supervisionato, fornendo numerosi vantaggi per l'azienda:
 
