@@ -1,5 +1,3 @@
-### Specifiche del progetto "Analisi dei reclami dei consumatori".
-
 L’obiettivo è migliorare l’efficacia nell’analisi dei reclami dei clienti tramite la ristrutturazione e la personalizzazione di un foglio di calcolo, al fine di ottimizzare l'accesso alle informazioni e il processo decisionale.
 
 **Valore Aggiunto Atteso**
