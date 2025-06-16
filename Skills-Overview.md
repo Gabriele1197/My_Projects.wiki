@@ -1,5 +1,5 @@
-* Analisi Dati;
-* Statistica;
+* Data Analysis;
+* Statistic;
 * Excel;
 * PowerBI;
 * Tableau;
