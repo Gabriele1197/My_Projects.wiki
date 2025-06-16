@@ -1,12 +1,7 @@
-Un'azienda ti ha incaricato di svolgere un'accurata analisi di tutti gli incidenti aerei che si sono verificati dal 1919 al 2023.
-A tal proposito mette a disposizione un dataset contenente all'incirca 25.000 incidenti aerei, con lo scopo di ottenere le seguenti informazioni:
+A company has commissioned you to carry out a thorough analysis of all aviation accidents that occurred between 1919 and 2023. To this end, it provides a dataset containing approximately 25,000 airplane accidents, with the goal of extracting the following insights:
 
-* il paese dove si sono verificati più incidenti;
-
-* come sono distribuiti gli incidenti nei vari giorni della settimana e negli anni;
-
-* quali sono gli operatori più pericolosi;
-
-* quale velivolo ha causato più vittime;
-
-* come si sono evoluti gli incidenti dopo l'11 Settembre.
+- The country with the highest number of accidents;
+- The distribution of accidents by day of the week and by year;
+- The most dangerous operators;
+- The aircraft responsible for the highest number of fatalities;
+- How the trend of accidents evolved after September 11th.
