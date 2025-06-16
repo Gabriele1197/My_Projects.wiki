@@ -32,7 +32,6 @@ Through this analysis, the company gains highly valuable insights:
 - Engagement behavior analysis: insights into whether negative tweets attract more attention or generate more discussion than positive ones — useful for marketing strategies;
 - Sentiment-price correlation: strategic indicators of how public sentiment might influence (or be influenced by) Bitcoin’s market value.
 
-This analysis provides a useful tool for **data-driven business decisions**, offering a **competitive advantage** in the cryptocurrency market.
 
 **Bitcoin price data source:**  
 [https://www.kaggle.com/code/rajatraj0502/bitcoin-price-2014-2023/input](https://www.kaggle.com/code/rajatraj0502/bitcoin-price-2014-2023/input)
