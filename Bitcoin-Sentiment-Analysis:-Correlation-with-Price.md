@@ -35,3 +35,5 @@ Through this analysis, the company gains highly valuable insights:
 
 **Bitcoin price data source:**  
 [https://www.kaggle.com/code/rajatraj0502/bitcoin-price-2014-2023/input](https://www.kaggle.com/code/rajatraj0502/bitcoin-price-2014-2023/input)
+
+Please download the raw file to properly view the code.
