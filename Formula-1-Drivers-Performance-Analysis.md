@@ -1,0 +1,2 @@
+A company specializes in analyzing the performance of drivers and teams in the world of Formula 1. The goal of this project is to analyze the results of the 2008 Formula 1 World Championship using the data provided by the company.
+This file contains detailed information about the drivers, constructors, cities, and countries of the Grand Prix, as well as the finishing positions of each driver. Based on this data, several functions will be implemented to provide an in-depth analysis of points, wins, and podiums at both the individual and constructor levels.
