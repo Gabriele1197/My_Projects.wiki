@@ -2,9 +2,9 @@ This project aims to improve and optimize an existing spreadsheet that tracks th
 
 **Expected Added Value:** 
 
-*Improvement of trading operations management and analysis;
+* Improvement of trading operations management and analysis;
 
-*Implementation of interactive visualization tools that enhance data understanding;
+* Implementation of interactive visualization tools that enhance data understanding;
 
-*Automation of financial analysis functions, reducing the time and resources required for manual analysis.
+* Automation of financial analysis functions, reducing the time and resources required for manual analysis.
 
